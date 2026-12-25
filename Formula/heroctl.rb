@@ -2,28 +2,28 @@
 class Heroctl < Formula
   desc "CLI for Infra-Heroes: deploy apps to MicroVMs hosted in Germany"
   homepage "https://infra-heroes.de"
-  version "1.37.0"
+  version "1.39.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://infra-heroes.de/downloads/heroctl/v1.37.0/heroctl-darwin-arm64"
-      sha256 "7e20aa09d36a5304277340af8ecfe82ace079baddbfb92535e361e050a234d1a"
+      url "https://infra-heroes.de/downloads/heroctl/v1.39.0/heroctl-darwin-arm64"
+      sha256 "03cd8dd623ff9f56f5838365754816aa14b9e807887e25fb6899c69ccc17ae77"
     end
     on_intel do
-      url "https://infra-heroes.de/downloads/heroctl/v1.37.0/heroctl-darwin-amd64"
-      sha256 "a562691e15c5fc0676ed0560f1c7ac6c1da2b5200add5238a851b63fcb9899a4"
+      url "https://infra-heroes.de/downloads/heroctl/v1.39.0/heroctl-darwin-amd64"
+      sha256 "b2a4da50609f4526fe977ae94aeb68ebea7daa6d9bfb40d704da47bc26cb0d01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://infra-heroes.de/downloads/heroctl/v1.37.0/heroctl-linux-arm64"
-      sha256 "ca1ff360ec53403ea6e4c25f3ff747fa3d67c41bb580b00379401fd3a5475e63"
+      url "https://infra-heroes.de/downloads/heroctl/v1.39.0/heroctl-linux-arm64"
+      sha256 "5edd800a070919974112bc4feded8ca963cba6a83e88093f9cf5742defc18634"
     end
     on_intel do
-      url "https://infra-heroes.de/downloads/heroctl/v1.37.0/heroctl-linux-amd64"
-      sha256 "883d03421165c10358425246decc65aa0e489b6f971f75d93ff87a92b2a535cd"
+      url "https://infra-heroes.de/downloads/heroctl/v1.39.0/heroctl-linux-amd64"
+      sha256 "80438e6d8921180c9679b3515ddb722125d55dacb6a6362d2f4ee32c92803ea7"
     end
   end
 
